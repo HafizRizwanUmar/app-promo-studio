@@ -1,0 +1,14 @@
+{
+  "name": "app-promo-studio",
+  "displayName": "App Promo & Store Assets Studio",
+  "version": "1.0.0",
+  "author": "Minderfly",
+  "repository": "https://github.com/HafizRizwanUmar/app-promo-studio",
+  "description": "End-to-end studio for creating multi-format promotional & intro videos (16:9, 9:16 Reels/Shorts, 1:1, iOS App Previews, GIF/WebM) and store listing asset packs for iOS App Store, Google Play, Microsoft Store, macOS, and Web.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Create an intro and promotional video suite for this app in 16:9, 9:16 vertical, and iOS App Preview formats",
+    "Generate all store assets (screenshots, icons, feature graphics, and banners) for iOS App Store, Google Play, and Microsoft Store",
+    "Audit this app's UI theme and build a complete launch media kit with promo video, store screenshots, and social cards"
+  ]
+}
